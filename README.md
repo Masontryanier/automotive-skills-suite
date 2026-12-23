@@ -272,3 +272,10 @@ MIT — see LICENSE file.
 Built with Claude. Designed for automotive safety, cybersecurity, and quality engineers shipping real programs.
 
 </div>
+
+
+## About This Project
+This is a personal side project built in spare time.
+There is no official support or SLA.
+Maintenance happens when free time is available.
+⭐ Star if you enjoy it.
