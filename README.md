@@ -279,3 +279,23 @@ This is a personal side project built in spare time.
 There is no official support or SLA.
 Maintenance happens when free time is available.
 ⭐ Star if you enjoy it.
+
+
+## Rate Limiting
+
+Public API endpoints enforce rate limits:
+
+| Plan | Rate Limit | Burst |
+|------|-----------|-------|
+| Free | 60 req/min | 10 |
+| Pro | 1000 req/min | 50 |
+| Enterprise | Custom | Custom |
+
+### Response Headers
+```
+X-RateLimit-Limit: 60
+X-RateLimit-Remaining: 47
+X-RateLimit-Reset: 1705000000
+```
+
+HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
